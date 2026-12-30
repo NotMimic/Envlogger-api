@@ -1,0 +1,25 @@
+# LeakD Env Logger - by Prostone - leakd.fr
+add_executable(rbxenv main.cpp outputs.cpp memory.cpp ${PROJECT_SOURCE_DIR}/src/core/small_blocks.cpp)
+target_link_libraries(rbxenv PRIVATE rbx_fetch rbx_rounds rbx_engine rbx_exec)
+if(WIN32)
+    target_compile_definitions(rbxenv PRIVATE _WIN32_WINNT=0x0A00)
+    target_sources(rbxenv PRIVATE ${PROJECT_SOURCE_DIR}/src/app.rc)
+endif()
+if(TARGET rbx_recon)
+    target_link_libraries(rbxenv PRIVATE rbx_recon)
+    target_compile_definitions(rbxenv PRIVATE RBXENV_HAS_RECON)
+endif()
+if(MSVC)
+    target_link_options(rbxenv PRIVATE /STACK:16777216)
+    target_link_options(rbxenv PRIVATE /DELAYLOAD:winhttp.dll /DELAYLOAD:advapi32.dll)
+    target_link_libraries(rbxenv PRIVATE delayimp)
+    if(NOT RBXENV_ASAN)
+        target_link_options(rbxenv PRIVATE /DEPENDENTLOADFLAG:0x800)
+    endif()
+endif()
+if(RBXENV_VERSIONS)
+    add_custom_command(TARGET rbxenv POST_BUILD
+        COMMAND ${CMAKE_COMMAND} -DDIST=${RBXENV_DIST} -DROOT=${PROJECT_SOURCE_DIR} -DENGINE=$<TARGET_FILE:rbxenv>
+            -P ${PROJECT_SOURCE_DIR}/cmake/publish.cmake
+        VERBATIM)
+endif()

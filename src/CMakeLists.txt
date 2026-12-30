@@ -1,0 +1,16 @@
+# LeakD Env Logger - by Prostone - leakd.fr
+add_library(rbx_common INTERFACE)
+target_include_directories(rbx_common INTERFACE ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(rbx_common INTERFACE Luau.VM Luau.Compiler Luau.Ast rbx_client_crt)
+
+add_subdirectory(core)
+add_subdirectory(api)
+add_subdirectory(datatypes)
+add_subdirectory(engine/model)
+add_subdirectory(engine)
+add_subdirectory(exec)
+add_subdirectory(rounds)
+add_subdirectory(fetch)
+add_subdirectory(recon)
+add_subdirectory(cli)
+add_subdirectory(web)

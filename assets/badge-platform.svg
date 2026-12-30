@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="26" role="img" aria-label="platform: Windows x64">
+<clipPath id="r"><rect width="168" height="26" rx="7"/></clipPath>
+<g clip-path="url(#r)"><rect width="71" height="26" fill="#1f2033"/><rect x="71" width="97" height="26" fill="#7fe0b0"/></g>
+<g font-family="Segoe UI,Verdana,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+<text x="35.5" y="17.5" fill="#e8eaf6" textLength="49" lengthAdjust="spacingAndGlyphs">platform</text>
+<text x="119.5" y="17.5" fill="#140e0a" textLength="75" lengthAdjust="spacingAndGlyphs">Windows x64</text>
+</g></svg>

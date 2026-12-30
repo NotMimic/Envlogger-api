@@ -1,0 +1,4 @@
+cpp-httplib v0.72.0 (MIT, see LICENSE), unmodified single header.
+Source: https://raw.githubusercontent.com/yhirose/cpp-httplib/v0.72.0/httplib.h
+SHA-256: f80415b523826eba32ce12cbcea998e90b0af70074216335baa1b61c677e5ed6
+Used only by src/web and tests/web.

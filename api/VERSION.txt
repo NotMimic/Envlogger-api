@@ -1,0 +1,5 @@
+roblox_version=0.751.0.7511605
+client_version_hash=version-f5b76192db064e09
+source=https://setup.rbxcdn.com/version-f5b76192db064e09-Full-API-Dump.json
+flags_source=https://clientsettingscdn.roblox.com/v2/settings/application/PCDesktopClient
+fetched=2026-12-25

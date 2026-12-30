@@ -1,0 +1,70 @@
+{
+  "placeId": 1818,
+  "gameId": 13058,
+  "jobId": "00000000-0000-4000-8000-000000000000",
+  "placeVersion": 1,
+  "creatorId": 1,
+  "creatorType": "User",
+  "player": {
+    "userId": 1,
+    "name": "Player",
+    "displayName": "Player",
+    "accountAge": 365,
+    "membershipType": "None"
+  },
+  "platform": "Windows",
+  "players": 5,
+  "gamePreset": "none",
+  "gameActivity": true,
+  "suppose": true,
+  "supposeRuns": 12,
+  "locale": "en-us",
+  "executor": {
+    "name": "Potassium",
+    "version": "v2.7.6",
+    "identity": 8
+  },
+  "limits": {
+    "timeoutSeconds": 30,
+    "simulatedSeconds": 60,
+    "memoryMB": 1024,
+    "processMB": 3072,
+    "spareMB": 0,
+    "maxLogMB": 256,
+    "maxEvents": 2000000
+  },
+  "globals": {},
+  "typed": {},
+  "http": {
+    "internet": false,
+    "allowAll": false,
+    "allow": [],
+    "mocks": {
+      "https://example.com/hello.lua": {
+        "status": 200,
+        "headers": { "content-type": "text/plain" },
+        "body": "print('hello')"
+      }
+    }
+  },
+  "assets": {
+    "folder": "",
+    "files": {},
+    "standIns": true
+  },
+  "log": {
+    "path": "",
+    "jsonl": "",
+    "stdout": true,
+    "reads": true,
+    "fold": true
+  },
+  "explore": true,
+  "hookop": false,
+  "reconstruct": "",
+  "script": "",
+  "context": "executor",
+  "gameScripts": false,
+  "chunkName": "",
+  "seed": 0
+}
