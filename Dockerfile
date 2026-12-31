@@ -17,6 +17,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /app
 COPY . /app
 
+RUN sed -i 's/\<unix\>/unixTime/g' src/engine/until.cpp
+
 RUN cmake -S . -B build -DRBXENV_PUBLISH=OFF -DCMAKE_BUILD_TYPE=Release \
     && cmake --build build --target rbxenv -j2 \
     && find build -type f -name rbxenv -executable -exec install -m 755 {} /usr/local/bin/rbxenv \; \
